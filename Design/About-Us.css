@@ -1295,6 +1295,15 @@ select {
     color: var(--para-text);
     font-size: 14px;
 }
+ 
+/* New  */
+.team-grid-highlight{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 10px;
+    scale: 1.1;
+}
+
 
 
 /* ==============================
