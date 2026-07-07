@@ -43,6 +43,142 @@ html {
   margin: 0 6px;
 }
 
+/*============= Our service section New
+============================== */
+.event-slider {
+  padding: 40px 0;
+}
+
+
+/* LAYOUT */
+.slider-wrapper {
+  display: flex;
+  gap: 50px;
+  align-items: center;
+}
+
+/* IMAGE */
+.image-box {
+  width: 50%;
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+.image-box iframe {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 25px;
+  transform: scale(1.7);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+}
+
+/* CONTENT */
+.content-swipper {
+  width: 50%;
+  position: relative;
+  min-height: 280px;
+}
+
+/* GLASS CARD */
+.slider-content {
+  position: absolute;
+  opacity: 0;
+  transform: translateY(40px) scale(0.98);
+  transition: all 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+  padding: 40px;
+  border-radius: 25px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+/* ACTIVE */
+.slider-content.active {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+/* TEXT */
+.slider-content h2 {
+  color: #1a4174;
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.slider-content p {
+  color: #5c5c5c;
+  line-height: 1.7;
+  font-size: 15px;
+}
+
+/* BUTTONS */
+.nav-buttons {
+  position: absolute;
+  top: -70px;
+  right: 0;
+  display: flex;
+  gap: 10px;
+}
+
+.nav-buttons button {
+  border: none;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  cursor: pointer;
+  background: #fff;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.nav-buttons button:hover {
+  background: linear-gradient(135deg, #1a4174, #34537c);
+  color: #fff;
+  transform: scale(1.1);
+}
+
+/* RESPONSIVE */
+@media (max-width: 576px) {
+  .content-swipper {
+    height: 550px;
+  }
+
+  .slider-content {
+    padding: 20px;
+  }
+
+  .slider-wrapper {
+    gap: 70px;
+  }
+
+  .nav-buttons {
+    top: -60px !important;
+  }
+}
+
+@media (max-width: 992px) {
+  .slider-wrapper {
+    flex-direction: column;
+  }
+
+  .image-box,
+  .content-swipper {
+    width: 100%;
+  }
+
+  .image-box iframe {
+    height: 250px;
+  }
+
+  .nav-buttons {
+    top: -50px;
+  }
+}
+
 
 /*============= Our service section
 ============================== */

@@ -46,6 +46,37 @@
       />
     </noscript>
 
+    <!-- Google tag (gtag.js) -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-HQE7YVEXYK"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+
+      gtag("config", "G-HQE7YVEXYK");
+    </script>
+
+    <!-- Microsoft Clarity code  -->
+    <script type="text/javascript">
+      (function (c, l, a, r, i, t, y) {
+        c[a] =
+          c[a] ||
+          function () {
+            (c[a].q = c[a].q || []).push(arguments);
+          };
+        t = l.createElement(r);
+        t.async = 1;
+        t.src = "https://www.clarity.ms/tag/" + i;
+        y = l.getElementsByTagName(r)[0];
+        y.parentNode.insertBefore(t, y);
+      })(window, document, "clarity", "script", "wx0mnpyzag");
+    </script>
+
     <!-- ================= NON-BLOCKING CSS ================= -->
 
     <!-- Bootstrap -->
@@ -113,7 +144,7 @@
     </noscript>
 
     <!-- ================= THIRD PARTY SCRIPT ================= -->
-    <script
+    <!-- <script
       src="https://backend.nordanai.com/public/widget.js"
       defer
       nordankey="Z4hQ5Ib5teZZH"
@@ -123,7 +154,7 @@
         ad_storage: "denied",
         analytics_storage: "denied",
       });
-    </script>
+    </script> -->
   </head>
 
   <body>
@@ -158,7 +189,7 @@
               <a class="nav-link active" aria-current="page" href="index.html"
                 >Home</a
               >
-              <a class="nav-link" href="About-Us.html">About Us</a>
+              <a class="nav-link" href="about.html">About Us</a>
               <a class="nav-link" href="Capabilities.html">Capabilities</a>
               <a class="nav-link" href="Services.html">Services</a>
               <a class="nav-link" href="Partners.html">Partners & Clients</a>
@@ -371,10 +402,7 @@
                 </button>
 
                 <button class="btn btn-outline">
-                  <a
-                    href="Assests/pdf/Pittie-Logistics-Corporate-Deck.pdf"
-                    download
-                  >
+                  <a href="pdf/Pittie Logistics Corporate Deck.pdf" download>
                     Read More
                     <svg
                       width="24"
@@ -502,7 +530,7 @@
             <div class="Services-box mb-5" data-service="cf">
               <div class="Services-box-item col-5">
                 <img
-                  src="Assests/home/services-forward.webp"
+                  src="Assests/home/services-forward.jpg"
                   alt="Services Carry & Forward"
                 />
               </div>
@@ -569,7 +597,8 @@
               </div>
               <div class="Services-box-item col-5">
                 <img
-                  src="Assests/home/services-superstock.png"
+                  class="superstock"
+                  src="Assests/home/services-superstock.jpg"
                   alt="Services Super Stockist"
                 />
               </div>
@@ -579,7 +608,7 @@
             <div class="Services-box" data-service="bts">
               <div class="Services-box-item col-5">
                 <img
-                  src="Assests/home/services-suit.png"
+                  src="Assests/home/services-suit.jpg"
                   alt="Services Built To Suit"
                 />
               </div>
@@ -710,15 +739,8 @@
                 <!-- Slide 1 -->
                 <div class="swiper-slide testimonials-section-box d-flex">
                   <div class="testimonials-section-item">
-                    <!-- <div class="testimonials-section-rating">
-                    <span><i class="fa-solid fa-star"></i></span>
-                    <span><i class="fa-solid fa-star"></i></span>
-                    <span><i class="fa-solid fa-star"></i></span>
-                    <span><i class="fa-solid fa-star"></i></span>
-                    <span><i class="fa-solid fa-star"></i></span>
-                  </div> -->
                     <p class="ellipsis-text">
-                      Pittie has proved his ability to take on the challenge
+                      "Pittie has proved his ability to take on the challenge
                       given by Ramdev, said Acharya Balkrishna. “He did take
                       time initially but has soon contributed significantly that
                       gives us the confidence to hand over additional
@@ -728,7 +750,7 @@
                     <div class="testimonials-section-profile">
                       <img
                         src="Assests/home/testimonial-img1.webp"
-                        alt="Manish Bhatia"
+                        alt="Acharya Balkrishna"
                       />
                       <div>
                         <h3>Acharya Balkrishna</h3>
@@ -744,25 +766,18 @@
                 <!-- Slide 2 -->
                 <div class="swiper-slide testimonials-section-box d-flex">
                   <div class="testimonials-section-item">
-                    <!-- <div class="testimonials-section-rating">
-                    <span><i class="fa-solid fa-star"></i></span>
-                    <span><i class="fa-solid fa-star"></i></span>
-                    <span><i class="fa-solid fa-star"></i></span>
-                    <span><i class="fa-solid fa-star"></i></span>
-                    <span><i class="fa-solid fa-star"></i></span>
-                  </div> -->
                     <p class="ellipsis-text">
-                      Pittie Group has been a reliable warehousing and logistics
-                      partner for Coolberg, supporting our growing distribution
-                      needs with efficiency and scale. Their structured
-                      processes, strong warehousing infrastructure, and
-                      technology-led systems have helped ensure inventory
+                      "Pittie Group has been a reliable warehousing and
+                      logistics partner for Coolberg, supporting our growing
+                      distribution needs with efficiency and scale. Their
+                      structured processes, strong warehousing infrastructure,
+                      and technology-led systems have helped ensure inventory
                       accuracy and timely dispatches. The team has been
                       responsive and solution-oriented, especially during
                       periods of expansion. Their pan-India network has enabled
                       smoother market reach for the brand. Overall, Pittie Group
                       has played a key role in strengthening our supply chain
-                      operations.
+                      operations."
                     </p>
                     <div class="testimonials-section-profile">
                       <img
@@ -783,13 +798,6 @@
                 <!-- Slide 3 -->
                 <div class="swiper-slide testimonials-section-box d-flex">
                   <div class="testimonials-section-item">
-                    <!-- <div class="testimonials-section-rating">
-                    <span><i class="fa-solid fa-star"></i></span>
-                    <span><i class="fa-solid fa-star"></i></span>
-                    <span><i class="fa-solid fa-star"></i></span>
-                    <span><i class="fa-solid fa-star"></i></span>
-                    <span><i class="fa-solid fa-star"></i></span>
-                  </div> -->
                     <p class="ellipsis-text">
                       “Pittie demonstrated how niche categories can be scaled
                       when distribution meets branding.”
@@ -809,6 +817,44 @@
                     </div>
                   </div>
                 </div>
+
+                <!-- Slide 4 -->
+                <div class="swiper-slide testimonials-section-box d-flex">
+                  <div class="testimonials-section-item">
+                    <p class="ellipsis-text">
+                      “We have had a very positive experience working with
+                      Pittie Group for our MT and E-commerce business at O’cean
+                      Beverages. They have played a critical role in
+                      streamlining our supply chain and operational processes,
+                      bringing much-needed structure and efficiency. <br />
+                      What really stands out is their digital RTM model, which
+                      provides end-to-end visibility across the entire supply
+                      chain—from PO tracking and appointment scheduling to fill
+                      rates and RC updates. The daily tracking and real-time
+                      updates enable faster course correction and significantly
+                      support the team in consistently driving higher fill
+                      rates. <br />
+                      Their approach is not just operationally strong but also
+                      highly transparent and data-driven, which makes
+                      decision-making far more effective. Overall, Pittie Group
+                      has been a reliable and valuable partner in strengthening
+                      our MT and E-commerce operations.”
+                    </p>
+                    <div class="testimonials-section-profile">
+                      <img
+                        src="Assests/home/testimonial-img4.png"
+                        alt="Ruchi Agrawal"
+                      />
+                      <div>
+                        <h3>Ruchi Agrawal</h3>
+                        <span
+                          >Business Head- MT& E-commerce <br />
+                          Ocean Drinks Pvt Ltd</span
+                        >
+                      </div>
+                    </div>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
@@ -823,6 +869,9 @@
           ></div>
           <div
             class="testimonials-section-overlaybg3 testimonials-section-overlaybg"
+          ></div>
+          <div
+            class="testimonials-section-overlaybg4 testimonials-section-overlaybg"
           ></div>
         </div>
       </section>
@@ -1282,7 +1331,7 @@
             <h3 class="footer-title">Quick Links</h3>
             <ul class="footer-links">
               <li><a href="index.html">Home</a></li>
-              <li><a href="About-Us.html">About Us</a></li>
+              <li><a href="about.html">About Us</a></li>
               <li><a href="Capabilities.html">Capabilities</a></li>
               <li><a href="Services.html">Services</a></li>
               <li><a href="Partners.html">Partner & Clients</a></li>

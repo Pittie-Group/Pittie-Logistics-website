@@ -1295,12 +1295,12 @@ select {
     color: var(--para-text);
     font-size: 14px;
 }
- 
+
 /* New  */
-.team-grid-highlight{
+.team-grid-highlight {
     display: flex;
     justify-content: center;
-    margin-bottom: 10px;
+    margin-bottom: 40px;
     scale: 1.1;
 }
 
@@ -1616,7 +1616,7 @@ select {
     .best-at-col.right .feature-box {
         margin: 0 !important;
         justify-content: flex-start !important;
-        padding-bottom: 20px;
+        /* padding-bottom: 20px; */
     }
 
     .best-at-image img {

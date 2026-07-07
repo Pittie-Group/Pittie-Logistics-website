@@ -139,6 +139,11 @@
         padding: 0;
     }
 
+    .coverage-map img {
+        width: 110%;
+        margin-left: 10px;
+    }
+
     .row .tech-card .tech-content {
         padding: 20px 10px;
     }
@@ -312,27 +317,39 @@
 
     }
 
-    .warehouse-card {
+    .warehouse-grid-slider {
+        overflow: hidden;
         width: 100%;
-        text-align: center;
-        padding: 20px 0 !important;
-        height: 100%;
     }
 
-    .warehouse-grid {
-        grid-template-columns: 1fr;
+    .warehouse-grid-wrapper {
+        display: flex;
+        transition: transform 0.5s ease;
+    }
+
+    .warehouse-card p {
+        font-size: 15px !important;
+    }
+
+    .warehouse-card h4 {
+        font-size: 25px !important;
+    }
+
+    .warehouse-card {
+        flex: 0 0 100%;
+        text-align: center;
+        padding: 20px 10px !important;
     }
 
     .warehouse-image {
-        grid-column: span 1;
+        display: none;
     }
-}
 
+}
 
 
 .op-header svg {
     stroke: var(--bg-primary);
-
 }
 
 @media (max-width: 576px) {

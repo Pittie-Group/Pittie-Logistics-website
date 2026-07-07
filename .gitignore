@@ -1,3 +1,5 @@
 
 # php ignore for hostinger pass and id
 config.php
+.vscode
+.git

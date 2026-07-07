@@ -303,20 +303,6 @@ function initTestimonials() {
 
 initTestimonials();
 
-// INIT
-// initTestimonials();
-
-// document.addEventListener("click", function (e) {
-//   const text = e.target.closest(".ellipsis-text");
-
-//   if (!text) return;
-
-//   e.preventDefault();
-//   e.stopPropagation();
-
-//   text.classList.toggle("expanded");
-// });
-
 // ================= BLOGS =================
 function initBlogs() {
   const swiperEl = document.querySelector(".blogs-section-wrapper");

@@ -1,26 +1,26 @@
-const navItems = document.querySelectorAll(".services-nav li");
-const contents = document.querySelectorAll(".service-content");
+// const navItems = document.querySelectorAll(".services-nav li");
+// const contents = document.querySelectorAll(".service-content");
 
-let currentIndex = 0;
-let interval;
+// let currentIndex = 0;
+// let interval;
 
-function showContent(index) {
-  navItems.forEach((item) => item.classList.remove("active"));
-  contents.forEach((content) => content.classList.remove("active"));
+// function showContent(index) {
+//   navItems.forEach((item) => item.classList.remove("active"));
+//   contents.forEach((content) => content.classList.remove("active"));
 
-  navItems[index].classList.add("active");
-  contents[index].classList.add("active");
+//   navItems[index].classList.add("active");
+//   contents[index].classList.add("active");
 
-  currentIndex = index;
-}
+//   currentIndex = index;
+// }
 
-navItems.forEach((item, index) => {
-  item.addEventListener("click", () => {
-    clearInterval(interval);
-    showContent(index);
-    startAutoSlide();
-  });
-});
+// navItems.forEach((item, index) => {
+//   item.addEventListener("click", () => {
+//     clearInterval(interval);
+//     showContent(index);
+//     startAutoSlide();
+//   });
+// });
 
 // function startAutoSlide() {
 //   interval = setInterval(() => {
@@ -33,30 +33,46 @@ navItems.forEach((item, index) => {
 
 // URL redirect handling (without breaking existing logic)
 
-const params = new URLSearchParams(window.location.search);
-const serviceIndex = params.get("service");
+// const params = new URLSearchParams(window.location.search);
+// const serviceIndex = params.get("service");
 
-if (serviceIndex !== null && contents[serviceIndex]) {
-  clearInterval(interval);
+// if (serviceIndex !== null && contents[serviceIndex]) {
+//   clearInterval(interval);
 
-  // Open correct service
-  showContent(Number(serviceIndex));
+//   // Open correct service
+//   showContent(Number(serviceIndex));
 
-  // Smooth scroll AFTER page render
-  window.addEventListener("load", () => {
-    setTimeout(() => {
-      document.querySelector("#services-content").scrollIntoView({
-        behavior: "smooth",
-        block: "start",
-      });
-    }, 300);
-  });
+//   // Smooth scroll AFTER page render
+//   window.addEventListener("load", () => {
+//     setTimeout(() => {
+//       document.querySelector("#services-content").scrollIntoView({
+//         behavior: "smooth",
+//         block: "start",
+//       });
+//     }, 300);
+//   });
 
-  // Restart slider
-  startAutoSlide();
-}
+//   // Restart slider
+//   startAutoSlide();
+// }
+
+document.addEventListener("DOMContentLoaded", () => {
+  const params = new URLSearchParams(window.location.search);
+  const serviceIndex = params.get("service");
+
+  const slides = document.querySelectorAll(".slider-content");
+
+  if (serviceIndex !== null && slides[serviceIndex]) {
+    // Remove active from all
+    slides.forEach(slide => slide.classList.remove("active"));
+
+    // Add active to selected one
+    slides[serviceIndex].classList.add("active");
+  }
+});
 
 // Collaboration section overlays and hotspots
+
 document.addEventListener("DOMContentLoaded", () => {
   const overlays = [
     "overlayImage",
@@ -135,4 +151,27 @@ document.addEventListener("DOMContentLoaded", () => {
   startAuto();
 });
 
-//
+//New Headder
+
+const slides = document.querySelectorAll(".slider-content");
+
+let currentIndex = 0;
+
+document.querySelector(".next").onclick = () => {
+  changeSlide(currentIndex + 1);
+};
+
+document.querySelector(".prev").onclick = () => {
+  changeSlide(currentIndex - 1);
+};
+
+function changeSlide(newIndex) {
+  if (newIndex >= slides.length) newIndex = 0;
+  if (newIndex < 0) newIndex = slides.length - 1;
+
+  slides[currentIndex].classList.remove("active");
+
+  currentIndex = newIndex;
+
+  slides[currentIndex].classList.add("active");
+}

@@ -194,11 +194,6 @@ h6 {
     width: 100%;
 }
 
-/* Optional: hover par bhi line aaye */
-/* .navbar-nav .nav-link:hover::after {
-    width: 100%;
-} */
-
 .navbar-nav .nav-link.active {
     color: var(--text-primary);
     font-weight: 700;
@@ -219,15 +214,6 @@ h6 {
 /* ==============================
    Logistics CTA – Transport Services
    ============================== */
-
-/* .logistics-cta-section {
-    border-radius: var(--radius24);
-    background: linear-gradient(90deg,
-            #0B2E5F 0%,
-            #1A4174 60%,
-            #2C5FA6 100%);
-    margin: 50px 10px;
-} */
 
 .cta-transport {
     border-radius: var(--radius24);

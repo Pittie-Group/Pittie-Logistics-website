@@ -1,16 +1,15 @@
+const items = document.querySelectorAll(".op-item");
 
-const items = document.querySelectorAll('.op-item');
-
-items.forEach(item => {
-  item.querySelector('.op-header').addEventListener('click', () => {
-    items.forEach(i => {
-      if (i !== item) i.classList.remove('active');
+items.forEach((item) => {
+  item.querySelector(".op-header").addEventListener("click", () => {
+    items.forEach((i) => {
+      if (i !== item) i.classList.remove("active");
     });
-    item.classList.toggle('active');
+    item.classList.toggle("active");
   });
 });
 
-//  scrolll Effect 
+//  scrolll Effect
 // const cards = document.querySelectorAll(".tech-card");
 
 // const observer = new IntersectionObserver(
@@ -37,14 +36,13 @@ const TAB = 28;
 
 let currentMode = null; // "desktop" | "mobile"
 
-
 function initDesktopStack() {
   currentMode = "desktop";
 
-  ScrollTrigger.getAll().forEach(st => st.kill());
+  ScrollTrigger.getAll().forEach((st) => st.kill());
   gsap.killTweensOf(cards);
 
-  cards.forEach(card => {
+  cards.forEach((card) => {
     gsap.set(card, { position: "relative", y: 0 });
   });
 
@@ -55,8 +53,8 @@ function initDesktopStack() {
       end: () => `+=${cards.length * 100}%`,
       scrub: true,
       pin: true,
-      pinSpacing: true
-    }
+      pinSpacing: true,
+    },
   });
 
   tl.add(() => {
@@ -67,7 +65,7 @@ function initDesktopStack() {
         left: 0,
         width: "100%",
         y: i * (CARD_HEIGHT + GAP),
-        zIndex: cards.length - i
+        zIndex: cards.length - i,
       });
     });
   });
@@ -76,23 +74,22 @@ function initDesktopStack() {
     tl.to(card, {
       y: i * TAB,
       zIndex: cards.length + i,
-      ease: "none"
+      ease: "none",
     });
   });
 }
 
-
 function initMobileStack() {
   currentMode = "mobile";
 
-  ScrollTrigger.getAll().forEach(st => st.kill());
+  ScrollTrigger.getAll().forEach((st) => st.kill());
   gsap.killTweensOf(cards);
 
-  cards.forEach(card => {
+  cards.forEach((card) => {
     gsap.set(card, {
       position: "relative",
       y: 0,
-      clearProps: "transform"
+      clearProps: "transform",
     });
   });
 
@@ -106,8 +103,8 @@ function initMobileStack() {
       scrub: true,
       pin: true,
       pinSpacing: true,
-      anticipatePin: 1
-    }
+      anticipatePin: 1,
+    },
   });
 
   // stack cards
@@ -119,7 +116,7 @@ function initMobileStack() {
         left: 0,
         width: "100%",
         y: i * (CARD_HEIGHT + GAP),
-        zIndex: cards.length - i
+        zIndex: cards.length - i,
       });
     });
   });
@@ -128,13 +125,10 @@ function initMobileStack() {
   cards.forEach((card, i) => {
     tl.to(card, {
       y: i * TAB,
-      ease: "none"
+      ease: "none",
     });
   });
 }
-
-
-
 
 function initTechStackByScreen() {
   const isMobile = window.innerWidth <= 900;
@@ -159,11 +153,14 @@ window.addEventListener("resize", () => {
 
 
 
-// couting js for network and warehouse section 
+
+
+
+// couting js for network and warehouse section
 
 document.addEventListener("DOMContentLoaded", () => {
   const counters = document.querySelectorAll(
-    ".coverage-stats h4, .warehouse-card h4"
+    ".coverage-stats h4, .warehouse-card h4",
   );
 
   const speed = 60;
@@ -205,8 +202,39 @@ document.addEventListener("DOMContentLoaded", () => {
         }
       });
     },
-    { threshold: 0.4 }
+    { threshold: 0.4 },
   );
 
   counters.forEach((counter) => observer.observe(counter));
 });
+
+
+
+
+// Warehouse capabilities for mobile slider
+
+function WarehouseSlider() {
+  if (window.innerWidth > 576) return;
+
+  const track = document.querySelector(".warehouse-grid-wrapper");
+  const cards = document.querySelectorAll(".warehouse-card");
+
+  let index = 0;
+  const total = cards.length;
+
+  const gap = 20; // 👈 tumhara gap
+
+  setInterval(() => {
+    index++;
+
+    if (index >= total) index = 0;
+
+    const cardWidth = cards[0].offsetWidth;
+
+    const move = index * (cardWidth + gap);
+
+    track.style.transform = `translateX(-${move}px)`;
+  }, 2500);
+}
+
+WarehouseSlider()
